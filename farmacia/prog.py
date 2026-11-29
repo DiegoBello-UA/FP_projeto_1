@@ -12,7 +12,7 @@ def main():
     if len(sys.argv) > 1:
         ficheiro = sys.argv[1]
     else:
-        ficheiro = "produtos.txt"
+        ficheiro = "farmacia/produtos.txt"
 
 
     produtos = ler_produtos(ficheiro)
