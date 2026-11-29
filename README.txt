@@ -1,5 +1,29 @@
 # README - Informações sobre o trabalho
 
+
+
+
+Por agora a main é o proj.py, executa para veres o programa a correr
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Este ficheiro tem a identificação do grupo e instruções e informações
 necessárias para os utilizadores testarem e avaliarem o trabalho.
 
